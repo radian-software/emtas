@@ -1,10 +1,10 @@
 ;;; emtas.el --- Absurdly fast Emacs startup time -*- lexical-binding: t -*-
 
-;; Copyright (C) 2019 Radon Rosborough
+;; Copyright (C) 2026 Radian LLC and contributors
 
-;; Author: Radon Rosborough <radon.neon@gmail.com>
+;; Author: Radian LLC <contact+emtas@radian.codes>
 ;; Created: 2 Jan 2020
-;; Homepage: https://github.com/raxod502/emtas
+;; Homepage: https://github.com/radian-software/emtas
 ;; Keywords: convenience
 ;; Package-Requires: ((emacs "25.1") (heap "0.5"))
 ;; Version: 0
